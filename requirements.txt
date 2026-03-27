@@ -1,0 +1,4 @@
+ultralytics
+opencv-python
+pandas
+lapx>=0.5.2
